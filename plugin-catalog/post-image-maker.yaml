@@ -1,0 +1,18 @@
+name: post-image-maker
+title: Post Image Maker
+repo: https://github.com/KellerAI/post-image-maker
+sha: 3380ceed772b117f638afc57109043b3f4b1998e
+description: "Skills-only plugin. Turns a pasted post into an image for X or LinkedIn: a short style quiz, four style options, a labeled contact sheet and a recommended pick. Never posts. Disclosure: image generation uses the host's own image tool and may use the user's credits (it estimates and asks first); no network calls of its own, no shell, no stored credentials, no telemetry."
+maintainer: KellerAI
+tier: community
+category: general
+requires_hermes: ">=0.22.0"
+docs_url: https://github.com/KellerAI/post-image-maker#readme
+version: "0.1.0"
+readme: true
+platforms: []
+capabilities:
+  provides_tools: []
+  provides_hooks: []
+  provides_middleware: []
+  requires_env: []
