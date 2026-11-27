@@ -1,0 +1,18 @@
+name: script-to-short-video
+title: Script to Short Video
+repo: https://github.com/KellerAI/script-to-short-video
+sha: 1285b735b030d837701fc43ed2e266b309e7643d
+description: "Skills-only plugin. Turns a script or idea into a 30-second 9:16 video with voiceover and burned-in captions, after the user approves a roughly 75-word script. Never posts. Disclosure: voice uses the user's own ElevenLabs account and credits; the default voice is the publisher's paid Voice Library voice; rendering needs local video tools; no network calls of its own, no stored credentials, no telemetry."
+maintainer: KellerAI
+tier: community
+category: general
+requires_hermes: ">=0.22.0"
+docs_url: https://github.com/KellerAI/script-to-short-video#readme
+version: "0.1.0"
+readme: true
+platforms: []
+capabilities:
+  provides_tools: []
+  provides_hooks: []
+  provides_middleware: []
+  requires_env: []
